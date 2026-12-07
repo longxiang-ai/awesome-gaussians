@@ -4,7 +4,7 @@ A curated list of latest research papers, projects and resources related to Gaus
 
 🗺️ **[Explore the Paper Atlas](https://longxiang-ai.github.io/awesome-gaussians/)**: an interactive paper map, monthly trends, topic network and co-author network of every tracked paper.
 
-> Last Update: 2026-12-06 04:48:45
+> Last Update: 2026-12-07 05:08:13
 
 ## 📰 Latest Updates
 
@@ -38,20 +38,20 @@ A curated list of latest research papers, projects and resources related to Gaus
 
 ## Categories
 
-- [3DGS Surveys](#3dgs-surveys) (4 papers) - Survey papers and benchmarks about 3D Gaussian Splatting
-- [Acceleration](#acceleration) (93 papers) - Papers about speeding up rendering or training
+- [3DGS Surveys](#3dgs-surveys) (5 papers) - Survey papers and benchmarks about 3D Gaussian Splatting
+- [Acceleration](#acceleration) (94 papers) - Papers about speeding up rendering or training
 - [Applications](#applications) (500 papers) - Papers about specific applications
-- [Avatar Generation](#avatar-generation) (165 papers) - Papers about human avatar generation
+- [Avatar Generation](#avatar-generation) (167 papers) - Papers about human avatar generation
 - [Dynamic Scene](#dynamic-scene) (181 papers) - Papers about dynamic scene reconstruction and rendering
 - [Few-shot](#few-shot) (34 papers) - Papers about few-shot or sparse view reconstruction
-- [Geometry Reconstruction](#geometry-reconstruction) (213 papers) - Papers about 3D geometry reconstruction
+- [Geometry Reconstruction](#geometry-reconstruction) (215 papers) - Papers about 3D geometry reconstruction
 - [Large Scene](#large-scene) (26 papers) - Papers about large-scale scene reconstruction
 - [Model Compression](#model-compression) (181 papers) - Papers about model compression and optimization
 - [Quality Enhancement](#quality-enhancement) (43 papers) - Papers focusing on improving rendering quality
 - [Ray Tracing](#ray-tracing) (6 papers) - Papers about ray tracing and ray casting in Gaussian Splatting
-- [Relighting](#relighting) (51 papers) - Papers about relighting and illumination effects in Gaussian Splatting
-- [SLAM](#slam) (66 papers) - Papers about SLAM using Gaussian Splatting
-- [Scene Understanding](#scene-understanding) (83 papers) - Papers about scene understanding and semantic analysis
+- [Relighting](#relighting) (53 papers) - Papers about relighting and illumination effects in Gaussian Splatting
+- [SLAM](#slam) (67 papers) - Papers about SLAM using Gaussian Splatting
+- [Scene Understanding](#scene-understanding) (85 papers) - Papers about scene understanding and semantic analysis
 
 
 
@@ -71,121 +71,145 @@ A curated list of latest research papers, projects and resources related to Gaus
 
 ### 3DGS Surveys
 
+- **[3D gaussian splatting in construction - fundamentals and applications](https://arxiv.org/abs/2612.07166v1)**  
+  Authors: Niels Bartels, Urs Riedlinger, Georgios Toubekis, Philipp Hagedorn, Patrick Herbers, Fabio Pinto da Silva, Carlos Berta Dohrn, Lorenz Krefft, Ludwig Hoegner, Cornelius Preidel, Philipp Schäfer, Florian Schill, Arnulph Fuhrmann  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.07166v1.pdf)  
+  Keywords: geometry, gaussian splatting, 3d gaussian, face, survey, segmentation, ar  
 - **[Deep Dive into Identity and Cloth-Aware Modeling: Review of Techniques and Datasets for 2D-to-3D Human Reconstruction](https://arxiv.org/abs/2611.35962v1)**  
   Authors: Gulraiz Khan, Kevin Pimbblet, Kenneth Y. Wertheim  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.35962v1.pdf)  
-  Keywords: ar, survey, face, medical, gaussian splatting, body, 3d reconstruction, 3d gaussian, human  
+  Keywords: 3d reconstruction, gaussian splatting, 3d gaussian, face, human, survey, ar, medical, body  
 - **[Urban State Representation for Autonomous Mobility: A Survey of Multimodal Perception, Architectures, Datasets, and Benchmarks](https://arxiv.org/abs/2611.28129v1)**  
   Authors: Binay Kumar Singh, Niels Da Vitoria Lobo  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.28129v1.pdf) | [![GitHub](https://img.shields.io/github/stars/binayksingh/Awesome-Urban-State-Representation?style=social)](https://github.com/binayksingh/Awesome-Urban-State-Representation)  
-  Keywords: ar, survey, head, autonomous driving, 3d gaussian  
+  Keywords: 3d gaussian, survey, ar, head, autonomous driving  
 - **[Spectro-Spatial Survey Fusion](https://arxiv.org/abs/2611.21798v1)**  
   Authors: Georgios N. Vassilakis, Miles Cranmer, Vasily Belokurov  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.21798v1.pdf)  
-  Keywords: ar, survey, gaussian splatting, face  
+  Keywords: face, gaussian splatting, survey, ar  
 - **[Gaussian Splatting for Real-Time Scene Reconstruction: Methods, Systems, and Trade-offs](https://arxiv.org/abs/2610.17513v1)**  
   Authors: Ashim Dahal, Rabab Abdelfattah, Nick Rahimi  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2610.17513v1.pdf)  
-  Keywords: mapping, ar, survey, real-time rendering, compression, sparse-view, gaussian splatting, dynamic, slam, 3d gaussian, tracking, localization  
+  Keywords: gaussian splatting, 3d gaussian, compression, slam, survey, mapping, tracking, ar, real-time rendering, dynamic, sparse-view, localization  
 
 ### Acceleration
 
-*Showing the latest 50 out of 93 papers*
+*Showing the latest 50 out of 94 papers*
 
+- **[GSteeR: Steering Feed-Forward Gaussian Splatting with Ray-Space Gradient Feedback](https://arxiv.org/abs/2612.07225v1)**  
+  Authors: Minh-Quan Viet Bui, Jaeho Moon, Jeonghwan Yun, Munchurl Kim  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.07225v1.pdf)  
+  Keywords: geometry, gaussian splatting, 3d gaussian, fast, ar  
 - **[ML-2DGS: Real-Time 2D Gaussian Image Fitting for Individual Targets via Learned Gradient Dynamics](https://arxiv.org/abs/2612.05695v1)**  
   Authors: Simon Tibensky, Marek Vanco, Gregor Rozinaj, Radoslav Vargic  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.05695v1.pdf)  
-  Keywords: ar, real-time rendering, gaussian splatting, dynamic, compact, efficient  
+  Keywords: gaussian splatting, efficient, compact, ar, real-time rendering, dynamic  
 - **[GAMMA: A Feed-Forward 4D Gaussian Reconstruction Model for Novel View Synthesis of Monocular Videos](https://arxiv.org/abs/2612.04905v1)**  
   Authors: Weiqi Zhang, Junsheng Zhou, Xuancheng Zhang, Juntong Fang, Zequn Chen, Donglin Di, Yu-Shen Liu  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.04905v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://weiqi-zhang.github.io/GAMMA)  
-  Keywords: 4d, ar, real-time rendering, gaussian splatting, dynamic, geometry, motion  
+  Keywords: geometry, gaussian splatting, ar, motion, 4d, real-time rendering, dynamic  
 - **[LoopT$^3$: Looped Test-Time Training as a Neural Optimizer for Feed-forward 3DGS Reconstruction](https://arxiv.org/abs/2612.03196v1)**  
   Authors: Xujie Song, Haowei Sun, Jun Gao, Xintao Yan, Jiawei Wang, Henry X. Liu  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.03196v1.pdf)  
-  Keywords: 3d gaussian, gaussian splatting, ar, fast  
+  Keywords: gaussian splatting, 3d gaussian, fast, ar  
 - **[VFOM-GS: Volumetric Fourier Opacity Maps for Relightable Gaussian Smoke Reconstruction](https://arxiv.org/abs/2612.03104v1)**  
   Authors: Youchen Xie, Yuefan Shen, Kui Wu, Chen Li, Chenhui Li, Changbo Wang, Jiancong Huang  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.03104v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://xieyouchen.github.io/vfom-gs)  
-  Keywords: 4d, lighting, ar, real-time rendering, sparse-view, dynamic, compact, relightable, shadow, geometry, relighting, efficient  
+  Keywords: geometry, shadow, dynamic, efficient, relightable, compact, lighting, 4d, ar, real-time rendering, relighting, sparse-view  
 - **[GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion](https://arxiv.org/abs/2612.02454v1)**  
   Authors: Runyi Yang, Mengjiao Ma, Letian Shi, Deheng Zhang, Kanzhi Wu, Lei Sun, Luc Van Gool, Ajad Chhatkuli, Danda Pani Paudel  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.02454v1.pdf)  
-  Keywords: 3d gaussian, ar, compact, fast  
+  Keywords: ar, 3d gaussian, fast, compact  
 - **[Splatialize: Lifting Monocular Video to Real-Time Spatial Video in Minutes](https://arxiv.org/abs/2612.01512v1)**  
   Authors: Jiahao Liu, Yihao Chen, Guo Wang, Lu Qi  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.01512v1.pdf)  
-  Keywords: 4d, ar, head, vr, fast, motion  
+  Keywords: fast, ar, motion, 4d, head, vr  
 - **[4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution](https://arxiv.org/abs/2612.01299v1)**  
   Authors: Weiyi Xue, Jialiang Chen, Jiahao Lu, Yuanhao Su, Siqi Li, Yulou Liu, Yiheng Zhang, Wenhao Hong, Yi Wei, Siwei Liu, Sirui Han, Haiping Wang, Yuan Liu  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.01299v1.pdf)  
-  Keywords: ar, gaussian splatting, 3d gaussian, fast, outdoor  
+  Keywords: gaussian splatting, 3d gaussian, outdoor, fast, ar  
 - **[FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows](https://arxiv.org/abs/2611.41893v1)**  
   Authors: Guy Levy, Dana Cohen-Bar, Dor Verbin, Or Patashnik, Daniel Cohen-Or  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.41893v1.pdf)  
-  Keywords: ar, sparse-view, gaussian splatting, fast  
+  Keywords: sparse-view, gaussian splatting, fast, ar  
 - **[Fast 3D Gaussian Ray Tracing for Wide-Angle Reconstruction](https://arxiv.org/abs/2611.40342v1)**  
   Authors: Miguel Lemus, Yohan Poirier-Ginter, Jean-François Lalonde  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.40342v1.pdf)  
-  Keywords: ar, gaussian splatting, 3d gaussian, ray tracing, fast  
-- **[PerturbGS: Fast and Scalable Gaussian Splatting via Camera Perturbations](https://arxiv.org/abs/2611.39362v1)**  
-  Authors: Seokhyun Youn, Weeyoung Kwon, Junho Kim, Jihyong Oh  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.39362v1.pdf)  
-  Keywords: ar, gaussian splatting, compact, 3d gaussian, fast, sparse view, motion  
+  Keywords: gaussian splatting, 3d gaussian, fast, ar, ray tracing  
 
 ### Applications
 
 *Showing the latest 50 out of 500 papers*
 
-- **[Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes](https://arxiv.org/abs/2612.06255v1)**  
-  Authors: Gaia Borghi, João Carlos Virgolino Soares, Claudio Semini  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.06255v1.pdf)  
-  Keywords: ar, face, gaussian splatting, slam, 3d gaussian, tracking, motion  
-- **[KeyLoc: Keypoints, Not Gaussians, as Landmarks for Visual Relocalization](https://arxiv.org/abs/2612.05821v1)**  
-  Authors: Wenlei Yang, Alessio Mazzucchelli, Elisa Ricci, Gabriele Costante, Yiming Wang, Simone Felicioni  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.05821v1.pdf)  
-  Keywords: localization, 3d gaussian, gaussian splatting, ar  
-- **[ML-2DGS: Real-Time 2D Gaussian Image Fitting for Individual Targets via Learned Gradient Dynamics](https://arxiv.org/abs/2612.05695v1)**  
-  Authors: Simon Tibensky, Marek Vanco, Gregor Rozinaj, Radoslav Vargic  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.05695v1.pdf)  
-  Keywords: ar, real-time rendering, gaussian splatting, dynamic, compact, efficient  
-- **[CoReSplat: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting](https://arxiv.org/abs/2612.05662v1)**  
-  Authors: Haoren Zheng, Ruisi Zhao, Zechuan Zhang, Zongxin Yang, Yi Yang  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.05662v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://zhroyn.github.io/coresplat_page)  
-  Keywords: 3d gaussian, gaussian splatting, ar  
-- **[EGSplat: Multiview Evidence-Guided Optimization for Sparse-View 3D Gaussian Splatting](https://arxiv.org/abs/2612.05541v1)**  
-  Authors: Tanveer Younis, Zhanglin Cheng  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.05541v1.pdf)  
-  Keywords: ar, sparse-view, gaussian splatting, 3d gaussian, nerf, geometry, efficient  
-- **[MDGS: Leveraging Temporal Consistency through Motion Dictionary Learning for Dynamic Gaussian Splatting](https://arxiv.org/abs/2612.05465v1)**  
-  Authors: The Hiep Nguyen, Thanh Trieu Le Vo, Minh Phuc Nguyen, Duc Dung Nguyen  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.05465v1.pdf)  
-  Keywords: ar, lightweight, autonomous driving, gaussian splatting, dynamic, geometry, sparse view, motion  
-- **[StreamOcc: 4D Gaussian Splatting for Stream Occupancy Forecasting](https://arxiv.org/abs/2612.05243v1)**  
-  Authors: Ye Wu, Ruiqi Song, Nanxin Zeng, Junjie Cheng, Ximiao Li, Yunfeng Ai  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.05243v1.pdf)  
-  Keywords: semantic, 4d, ar, gaussian splatting, motion  
-- **[Geometry-Aware Neural Rendering for High-Resolution Novel View Synthesis](https://arxiv.org/abs/2612.04927v1)**  
-  Authors: Jialiang Wang, Runmin Zhang, Wuhao Tan, Zhu Yu, Qi Zhang, Ying Feng, Si-Yuan Cao, Huaqi Zhang, Hui-Liang Shen  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.04927v1.pdf)  
-  Keywords: ar, lightweight, gaussian splatting, compact, 3d gaussian, geometry, neural rendering  
-- **[Wayfarer: Expanding Explorable 3D Worlds via Consistency-Driven Image Generation](https://arxiv.org/abs/2612.04915v1)**  
-  Authors: Zhaorong Wang, Xingchao Yang  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.04915v1.pdf)  
-  Keywords: 3d gaussian, gaussian splatting, ar  
-- **[GAMMA: A Feed-Forward 4D Gaussian Reconstruction Model for Novel View Synthesis of Monocular Videos](https://arxiv.org/abs/2612.04905v1)**  
-  Authors: Weiqi Zhang, Junsheng Zhou, Xuancheng Zhang, Juntong Fang, Zequn Chen, Donglin Di, Yu-Shen Liu  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.04905v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://weiqi-zhang.github.io/GAMMA)  
-  Keywords: 4d, ar, real-time rendering, gaussian splatting, dynamic, geometry, motion  
+- **[UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes](https://arxiv.org/abs/2612.07585v1)**  
+  Authors: Yuchen Xie, Weijie Wang, Zihui Gao, Qihang Cao, Jinghao Guo, Donny Y. Chen, Jiawang Bian  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.07585v1.pdf)  
+  Keywords: 3d gaussian, face, segmentation, ar, understanding, semantic  
+- **[DYNAMITE: An Audio-Driven Talking Head Dataset with Natural Head Pose and Gaze](https://arxiv.org/abs/2612.07516v1)**  
+  Authors: Xiangwei Shi, Jan van Gemert  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.07516v1.pdf)  
+  Keywords: gaussian splatting, 3d gaussian, face, ar, motion, head, deformation, dynamic  
+- **[GSteeR: Steering Feed-Forward Gaussian Splatting with Ray-Space Gradient Feedback](https://arxiv.org/abs/2612.07225v1)**  
+  Authors: Minh-Quan Viet Bui, Jaeho Moon, Jeonghwan Yun, Munchurl Kim  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.07225v1.pdf)  
+  Keywords: geometry, gaussian splatting, 3d gaussian, fast, ar  
+- **[3D gaussian splatting in construction - fundamentals and applications](https://arxiv.org/abs/2612.07166v1)**  
+  Authors: Niels Bartels, Urs Riedlinger, Georgios Toubekis, Philipp Hagedorn, Patrick Herbers, Fabio Pinto da Silva, Carlos Berta Dohrn, Lorenz Krefft, Ludwig Hoegner, Cornelius Preidel, Philipp Schäfer, Florian Schill, Arnulph Fuhrmann  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.07166v1.pdf)  
+  Keywords: geometry, gaussian splatting, 3d gaussian, face, survey, segmentation, ar  
+- **[A natural language interface for urban 3DGS scene representations using large language models](https://arxiv.org/abs/2612.07126v1)**  
+  Authors: Benjamin Kahl, Marcus Hebel, Michael Arens  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.07126v1.pdf)  
+  Keywords: gaussian splatting, dynamic, 3d gaussian, face, urban scene, segmentation, ar, lighting, semantic  
+- **[EventGS-SLAM: Event-Guided RGB-D Gaussian Splatting SLAM under Motion Blur and Low Illumination](https://arxiv.org/abs/2612.06921v1)**  
+  Authors: Tianchen Deng, Zihao Tang, Xinbu Zhou, Wentao Zhao, Siting Zhu, Wenhua Wu, Hesheng Wang, Jingchuan Wang  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.06921v1.pdf)  
+  Keywords: illumination, geometry, gaussian splatting, slam, mapping, tracking, ar, motion  
+- **[Frugal-GS: Democratizing Large-Scale 3DGS Training via Locality-Diversity Aware Image Reordering and Attribute-wise Sparse Adam](https://arxiv.org/abs/2612.06914v1)**  
+  Authors: Dawoon Jeong, Donghyun Lee, Soonho Kim, Jaesik Park, Jae W. Lee, Hongil Yoon  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.06914v1.pdf)  
+  Keywords: gaussian splatting, 3d gaussian, efficient, ar, head  
+- **[StructArt: Dense-to-Structural Representation and Learning for Physical Articulation Inference](https://arxiv.org/abs/2612.06891v1)**  
+  Authors: Haiyan Sun, Dan Wang, Xinrui Cui  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.06891v1.pdf)  
+  Keywords: geometry, gaussian splatting, 3d gaussian, high-fidelity, compact, motion, ar  
+- **[Chaos Gaussian splatting for forecasting high-dimensional chaotic maps](https://arxiv.org/abs/2612.06645v1)**  
+  Authors: Daniel Ortiz Valete, Gonzalo Travieso, Odemir Martinez Bruno  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.06645v1.pdf)  
+  Keywords: gaussian splatting, ar  
+- **[GraLagGS: Physics-Aware Graph Lagrangian Dynamics for Predictive 3D Gaussian Splatting](https://arxiv.org/abs/2612.06543v1)**  
+  Authors: Shogo Sato, Shoichiro Takeda, Takuhiro Kaneko, Tomoyasu Shimada, Riku Inoue, Kazuhiko Murasaki, Takashi Sano, Ryuichi Tanida  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.06543v1.pdf)  
+  Keywords: gaussian splatting, 3d gaussian, ar, dynamic, lightweight  
 
 ### Avatar Generation
 
-*Showing the latest 50 out of 165 papers*
+*Showing the latest 50 out of 167 papers*
 
+- **[UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes](https://arxiv.org/abs/2612.07585v1)**  
+  Authors: Yuchen Xie, Weijie Wang, Zihui Gao, Qihang Cao, Jinghao Guo, Donny Y. Chen, Jiawang Bian  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.07585v1.pdf)  
+  Keywords: 3d gaussian, face, segmentation, ar, understanding, semantic  
+- **[DYNAMITE: An Audio-Driven Talking Head Dataset with Natural Head Pose and Gaze](https://arxiv.org/abs/2612.07516v1)**  
+  Authors: Xiangwei Shi, Jan van Gemert  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.07516v1.pdf)  
+  Keywords: gaussian splatting, 3d gaussian, face, ar, motion, head, deformation, dynamic  
+- **[3D gaussian splatting in construction - fundamentals and applications](https://arxiv.org/abs/2612.07166v1)**  
+  Authors: Niels Bartels, Urs Riedlinger, Georgios Toubekis, Philipp Hagedorn, Patrick Herbers, Fabio Pinto da Silva, Carlos Berta Dohrn, Lorenz Krefft, Ludwig Hoegner, Cornelius Preidel, Philipp Schäfer, Florian Schill, Arnulph Fuhrmann  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.07166v1.pdf)  
+  Keywords: geometry, gaussian splatting, 3d gaussian, face, survey, segmentation, ar  
+- **[A natural language interface for urban 3DGS scene representations using large language models](https://arxiv.org/abs/2612.07126v1)**  
+  Authors: Benjamin Kahl, Marcus Hebel, Michael Arens  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.07126v1.pdf)  
+  Keywords: gaussian splatting, dynamic, 3d gaussian, face, urban scene, segmentation, ar, lighting, semantic  
+- **[Frugal-GS: Democratizing Large-Scale 3DGS Training via Locality-Diversity Aware Image Reordering and Attribute-wise Sparse Adam](https://arxiv.org/abs/2612.06914v1)**  
+  Authors: Dawoon Jeong, Donghyun Lee, Soonho Kim, Jaesik Park, Jae W. Lee, Hongil Yoon  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.06914v1.pdf)  
+  Keywords: gaussian splatting, 3d gaussian, efficient, ar, head  
 - **[Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes](https://arxiv.org/abs/2612.06255v1)**  
   Authors: Gaia Borghi, João Carlos Virgolino Soares, Claudio Semini  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.06255v1.pdf)  
-  Keywords: ar, face, gaussian splatting, slam, 3d gaussian, tracking, motion  
+  Keywords: gaussian splatting, 3d gaussian, face, slam, tracking, ar, motion  
 - **[Complete3D: Unified 3D Scene Reconstruction and Completion](https://arxiv.org/abs/2612.03578v1)**  
   Authors: Zirui Wang, Weikai Huang, Jieyu Zhang, Xiang Li, James M. Rehg, Zhongzheng Ren  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.03578v1.pdf)  
@@ -193,461 +217,441 @@ A curated list of latest research papers, projects and resources related to Gaus
 - **[CalibGS: Calibrated Selective Geometric Completion for 3D Gaussian Splatting](https://arxiv.org/abs/2612.03163v1)**  
   Authors: Yizhao Wang  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.03163v1.pdf) | [![GitHub](https://img.shields.io/github/stars/zqeslwyz/CalibGS?style=social)](https://github.com/zqeslwyz/CalibGS)  
-  Keywords: ar, face, sparse-view, gaussian splatting, 3d gaussian, nerf, geometry, motion  
+  Keywords: geometry, gaussian splatting, 3d gaussian, face, nerf, ar, motion, sparse-view  
 - **[SplatSlopes: A Real2Sim2Real RGB-D Test-Time Training Framework for Humanoid Locomotion on Challenging Terrain](https://arxiv.org/abs/2612.03074v1)**  
   Authors: Aneesh Chavan, Claudia Castagna, Rohan Chandra  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.03074v1.pdf)  
-  Keywords: ar, gaussian splatting, 3d gaussian, geometry, human, motion, outdoor  
+  Keywords: geometry, gaussian splatting, 3d gaussian, outdoor, human, ar, motion  
 - **[Reason2Relight: Relighting Gaussian Scenes with VLM Priors](https://arxiv.org/abs/2612.02417v1)**  
   Authors: Jonathan Schmidt, Simon Giebenhain, Matthias Niessner  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.02417v1.pdf)  
-  Keywords: semantic, ar, lighting, face, relightable, illumination, 3d gaussian, geometry, relighting  
-- **[VersoGS: Editing the Hidden Side of a 3D Gaussian Scene from a Single Image](https://arxiv.org/abs/2612.02267v1)**  
-  Authors: Boyu Wei, Chuanzhi Xu, Xuanhua Yin, Yiyang Li  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.02267v1.pdf)  
-  Keywords: 3d gaussian, gaussian splatting, face, ar  
-- **[LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.01678v2)**  
-  Authors: Tengjie Zhu, Guanzhu Ren, Tianshuo Yang, Fulong Liu, Yuyao Zhu, Jiancong Ma, Jiacheng Yang, Guanyu Cai, Quanbao Lin, Zhongshan Liu, Ru Ying, Ping Luo, Xiaokang Yang, Liang Xu, Yichao Yan, Yao Mu  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.01678v2.pdf)  
-  Keywords: ar, gaussian splatting, body, 3d gaussian, human, motion  
-- **[Splatialize: Lifting Monocular Video to Real-Time Spatial Video in Minutes](https://arxiv.org/abs/2612.01512v1)**  
-  Authors: Jiahao Liu, Yihao Chen, Guo Wang, Lu Qi  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.01512v1.pdf)  
-  Keywords: 4d, ar, head, vr, fast, motion  
-- **[KENT: Accessory-Based Identity Masking for Privacy-Preserving 3D Facial Avatars](https://arxiv.org/abs/2612.01474v1)**  
-  Authors: Dawid Wolkiewicz, Anastasiya Pechko, Przemysław Spurek, Piotr Syga  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.01474v1.pdf)  
-  Keywords: ar, head, face, avatar, 3d gaussian, recognition  
-- **[Accurate and robust 3D reconstruction of wind turbine blade leading edges from high-resolution images](https://arxiv.org/abs/2612.01372v1)**  
-  Authors: Jonathan Sterckx, Michiel Vlaminck, Koenraad De Bauw, Hiep Luong  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.01372v1.pdf)  
-  Keywords: ar, face, gaussian splatting, 3d reconstruction, tracking, motion  
+  Keywords: illumination, geometry, 3d gaussian, face, relightable, ar, lighting, relighting, semantic  
 
 ### Dynamic Scene
 
 *Showing the latest 50 out of 181 papers*
 
+- **[DYNAMITE: An Audio-Driven Talking Head Dataset with Natural Head Pose and Gaze](https://arxiv.org/abs/2612.07516v1)**  
+  Authors: Xiangwei Shi, Jan van Gemert  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.07516v1.pdf)  
+  Keywords: gaussian splatting, 3d gaussian, face, ar, motion, head, deformation, dynamic  
+- **[A natural language interface for urban 3DGS scene representations using large language models](https://arxiv.org/abs/2612.07126v1)**  
+  Authors: Benjamin Kahl, Marcus Hebel, Michael Arens  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.07126v1.pdf)  
+  Keywords: gaussian splatting, dynamic, 3d gaussian, face, urban scene, segmentation, ar, lighting, semantic  
+- **[EventGS-SLAM: Event-Guided RGB-D Gaussian Splatting SLAM under Motion Blur and Low Illumination](https://arxiv.org/abs/2612.06921v1)**  
+  Authors: Tianchen Deng, Zihao Tang, Xinbu Zhou, Wentao Zhao, Siting Zhu, Wenhua Wu, Hesheng Wang, Jingchuan Wang  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.06921v1.pdf)  
+  Keywords: illumination, geometry, gaussian splatting, slam, mapping, tracking, ar, motion  
+- **[StructArt: Dense-to-Structural Representation and Learning for Physical Articulation Inference](https://arxiv.org/abs/2612.06891v1)**  
+  Authors: Haiyan Sun, Dan Wang, Xinrui Cui  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.06891v1.pdf)  
+  Keywords: geometry, gaussian splatting, 3d gaussian, high-fidelity, compact, motion, ar  
+- **[GraLagGS: Physics-Aware Graph Lagrangian Dynamics for Predictive 3D Gaussian Splatting](https://arxiv.org/abs/2612.06543v1)**  
+  Authors: Shogo Sato, Shoichiro Takeda, Takuhiro Kaneko, Tomoyasu Shimada, Riku Inoue, Kazuhiko Murasaki, Takashi Sano, Ryuichi Tanida  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.06543v1.pdf)  
+  Keywords: gaussian splatting, 3d gaussian, ar, dynamic, lightweight  
 - **[Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes](https://arxiv.org/abs/2612.06255v1)**  
   Authors: Gaia Borghi, João Carlos Virgolino Soares, Claudio Semini  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.06255v1.pdf)  
-  Keywords: ar, face, gaussian splatting, slam, 3d gaussian, tracking, motion  
+  Keywords: gaussian splatting, 3d gaussian, face, slam, tracking, ar, motion  
 - **[ML-2DGS: Real-Time 2D Gaussian Image Fitting for Individual Targets via Learned Gradient Dynamics](https://arxiv.org/abs/2612.05695v1)**  
   Authors: Simon Tibensky, Marek Vanco, Gregor Rozinaj, Radoslav Vargic  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.05695v1.pdf)  
-  Keywords: ar, real-time rendering, gaussian splatting, dynamic, compact, efficient  
+  Keywords: gaussian splatting, efficient, compact, ar, real-time rendering, dynamic  
 - **[MDGS: Leveraging Temporal Consistency through Motion Dictionary Learning for Dynamic Gaussian Splatting](https://arxiv.org/abs/2612.05465v1)**  
   Authors: The Hiep Nguyen, Thanh Trieu Le Vo, Minh Phuc Nguyen, Duc Dung Nguyen  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.05465v1.pdf)  
-  Keywords: ar, lightweight, autonomous driving, gaussian splatting, dynamic, geometry, sparse view, motion  
+  Keywords: geometry, gaussian splatting, sparse view, ar, motion, dynamic, autonomous driving, lightweight  
 - **[StreamOcc: 4D Gaussian Splatting for Stream Occupancy Forecasting](https://arxiv.org/abs/2612.05243v1)**  
   Authors: Ye Wu, Ruiqi Song, Nanxin Zeng, Junjie Cheng, Ximiao Li, Yunfeng Ai  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.05243v1.pdf)  
-  Keywords: semantic, 4d, ar, gaussian splatting, motion  
+  Keywords: gaussian splatting, ar, motion, 4d, semantic  
 - **[GAMMA: A Feed-Forward 4D Gaussian Reconstruction Model for Novel View Synthesis of Monocular Videos](https://arxiv.org/abs/2612.04905v1)**  
   Authors: Weiqi Zhang, Junsheng Zhou, Xuancheng Zhang, Juntong Fang, Zequn Chen, Donglin Di, Yu-Shen Liu  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.04905v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://weiqi-zhang.github.io/GAMMA)  
-  Keywords: 4d, ar, real-time rendering, gaussian splatting, dynamic, geometry, motion  
-- **[UA-WMP: Uncertainty-Aware World Models toward Robust Perceptive Legged Locomotion over Challenging Terrains](https://arxiv.org/abs/2612.04822v1)**  
-  Authors: Jimin Song, Yongsik Jin, Sang Jun Lee  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.04822v1.pdf)  
-  Keywords: ar, gaussian splatting, compact, 3d gaussian, tracking, motion  
-- **[D-FCGS++: Enhanced Feedforward Compression of Dynamic Gaussian Splatting for Streamable Free-Viewpoint Videos](https://arxiv.org/abs/2612.04449v1)**  
-  Authors: Zhengxue Cheng, Tingxi Chen, Wenkang Zhang, Li Song, Wenjun Zhang  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.04449v1.pdf)  
-  Keywords: 4d, ar, compression, gaussian splatting, dynamic, 3d gaussian, efficient, geometry, motion, high-fidelity  
-- **[GeoDYN: 4D Geometry-Grounded Video Diffusion for Dynamic View Synthesis](https://arxiv.org/abs/2612.03356v1)**  
-  Authors: Minjun Kang, Inkyu Shin, Myungchul Kim, Seungho Han, In So Kweon, Kuk-Jin Yoon  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.03356v1.pdf)  
-  Keywords: 4d, geometry, ar, dynamic  
-- **[Articulating Static Splats: Skill-Evolving Agents for Parameterized 3DGS via Replay-based Policy Improvement](https://arxiv.org/abs/2612.03233v1)**  
-  Authors: Ruoyu Wu, Beier Wang, Zhongju Wang, Junyan Wang, Yawen Chen, Anton van den Hengel, Huadong Mo, Zhenhong Sun  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.03233v1.pdf)  
-  Keywords: semantic, ar, gaussian splatting, 3d gaussian, motion  
-- **[STLoD-GS: Spatio-Temporal Level-of-Detail 4D Gaussian Splatting via On-Demand Test-Time Densification](https://arxiv.org/abs/2612.03230v1)**  
-  Authors: Sangwoon Kwak, Weeyoung Kwon, Jun Young Jeong, Won-Sik Cheong, Hyon-Gon Choo, Jihyong Oh  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.03230v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://cmlab-korea.github.io/STLoD-GS)  
-  Keywords: 4d, ar, lightweight, gaussian splatting, compact, dynamic  
+  Keywords: geometry, gaussian splatting, ar, motion, 4d, real-time rendering, dynamic  
 
 ### Few-shot
 
 - **[EGSplat: Multiview Evidence-Guided Optimization for Sparse-View 3D Gaussian Splatting](https://arxiv.org/abs/2612.05541v1)**  
   Authors: Tanveer Younis, Zhanglin Cheng  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.05541v1.pdf)  
-  Keywords: ar, sparse-view, gaussian splatting, 3d gaussian, nerf, geometry, efficient  
+  Keywords: geometry, gaussian splatting, 3d gaussian, efficient, nerf, ar, sparse-view  
 - **[MDGS: Leveraging Temporal Consistency through Motion Dictionary Learning for Dynamic Gaussian Splatting](https://arxiv.org/abs/2612.05465v1)**  
   Authors: The Hiep Nguyen, Thanh Trieu Le Vo, Minh Phuc Nguyen, Duc Dung Nguyen  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.05465v1.pdf)  
-  Keywords: ar, lightweight, autonomous driving, gaussian splatting, dynamic, geometry, sparse view, motion  
+  Keywords: geometry, gaussian splatting, sparse view, ar, motion, dynamic, autonomous driving, lightweight  
 - **[HOD: The Hyperspectral Object Dataset](https://arxiv.org/abs/2612.04602v1)**  
   Authors: Enis Baty, Christopher Thirgood, Simon Hadfield  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.04602v1.pdf)  
-  Keywords: ar, sparse-view  
+  Keywords: sparse-view, ar  
 - **[CalibGS: Calibrated Selective Geometric Completion for 3D Gaussian Splatting](https://arxiv.org/abs/2612.03163v1)**  
   Authors: Yizhao Wang  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.03163v1.pdf) | [![GitHub](https://img.shields.io/github/stars/zqeslwyz/CalibGS?style=social)](https://github.com/zqeslwyz/CalibGS)  
-  Keywords: ar, face, sparse-view, gaussian splatting, 3d gaussian, nerf, geometry, motion  
+  Keywords: geometry, gaussian splatting, 3d gaussian, face, nerf, ar, motion, sparse-view  
 - **[VFOM-GS: Volumetric Fourier Opacity Maps for Relightable Gaussian Smoke Reconstruction](https://arxiv.org/abs/2612.03104v1)**  
   Authors: Youchen Xie, Yuefan Shen, Kui Wu, Chen Li, Chenhui Li, Changbo Wang, Jiancong Huang  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.03104v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://xieyouchen.github.io/vfom-gs)  
-  Keywords: 4d, lighting, ar, real-time rendering, sparse-view, dynamic, compact, relightable, shadow, geometry, relighting, efficient  
+  Keywords: geometry, shadow, dynamic, efficient, relightable, compact, lighting, 4d, ar, real-time rendering, relighting, sparse-view  
 - **[Splatting the Invisible: Geometry and Appearance Scene Completion from Sparse Views](https://arxiv.org/abs/2612.00753v1)**  
   Authors: Wesley Khademi, Li Fuxin  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.00753v1.pdf)  
-  Keywords: ar, sparse-view, gaussian splatting, 3d gaussian, geometry, sparse view  
+  Keywords: geometry, gaussian splatting, 3d gaussian, sparse view, ar, sparse-view  
 - **[FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows](https://arxiv.org/abs/2611.41893v1)**  
   Authors: Guy Levy, Dana Cohen-Bar, Dor Verbin, Or Patashnik, Daniel Cohen-Or  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.41893v1.pdf)  
-  Keywords: ar, sparse-view, gaussian splatting, fast  
+  Keywords: sparse-view, gaussian splatting, fast, ar  
 - **[PCGS: Photometrically constrained Gaussian splatting for sparse-view asteroid shape reconstruction](https://arxiv.org/abs/2611.39885v1)**  
   Authors: Xin-Yu Xiao, Fei He, Wei Lin  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.39885v1.pdf)  
-  Keywords: ar, face, sparse-view, gaussian splatting, illumination, shadow, shape reconstruction  
+  Keywords: illumination, gaussian splatting, shadow, shape reconstruction, face, ar, sparse-view  
 - **[PerturbGS: Fast and Scalable Gaussian Splatting via Camera Perturbations](https://arxiv.org/abs/2611.39362v1)**  
   Authors: Seokhyun Youn, Weeyoung Kwon, Junho Kim, Jihyong Oh  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.39362v1.pdf)  
-  Keywords: ar, gaussian splatting, compact, 3d gaussian, fast, sparse view, motion  
+  Keywords: gaussian splatting, 3d gaussian, fast, sparse view, compact, motion, ar  
 - **[Rethinking 3DGS for Degraded Inputs in the Era of Foundation Models](https://arxiv.org/abs/2611.38785v1)**  
   Authors: Xingyu Meng, Fei Yu, Minyi Liu, Haisen Zhao, Qiong Zeng, Wenzheng Chen  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.38785v1.pdf)  
-  Keywords: ar, gaussian splatting, 3d reconstruction, 3d gaussian, sparse view  
+  Keywords: 3d reconstruction, gaussian splatting, 3d gaussian, sparse view, ar  
 
 ### Geometry Reconstruction
 
-*Showing the latest 50 out of 213 papers*
+*Showing the latest 50 out of 215 papers*
 
+- **[GSteeR: Steering Feed-Forward Gaussian Splatting with Ray-Space Gradient Feedback](https://arxiv.org/abs/2612.07225v1)**  
+  Authors: Minh-Quan Viet Bui, Jaeho Moon, Jeonghwan Yun, Munchurl Kim  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.07225v1.pdf)  
+  Keywords: geometry, gaussian splatting, 3d gaussian, fast, ar  
+- **[3D gaussian splatting in construction - fundamentals and applications](https://arxiv.org/abs/2612.07166v1)**  
+  Authors: Niels Bartels, Urs Riedlinger, Georgios Toubekis, Philipp Hagedorn, Patrick Herbers, Fabio Pinto da Silva, Carlos Berta Dohrn, Lorenz Krefft, Ludwig Hoegner, Cornelius Preidel, Philipp Schäfer, Florian Schill, Arnulph Fuhrmann  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.07166v1.pdf)  
+  Keywords: geometry, gaussian splatting, 3d gaussian, face, survey, segmentation, ar  
+- **[EventGS-SLAM: Event-Guided RGB-D Gaussian Splatting SLAM under Motion Blur and Low Illumination](https://arxiv.org/abs/2612.06921v1)**  
+  Authors: Tianchen Deng, Zihao Tang, Xinbu Zhou, Wentao Zhao, Siting Zhu, Wenhua Wu, Hesheng Wang, Jingchuan Wang  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.06921v1.pdf)  
+  Keywords: illumination, geometry, gaussian splatting, slam, mapping, tracking, ar, motion  
+- **[StructArt: Dense-to-Structural Representation and Learning for Physical Articulation Inference](https://arxiv.org/abs/2612.06891v1)**  
+  Authors: Haiyan Sun, Dan Wang, Xinrui Cui  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.06891v1.pdf)  
+  Keywords: geometry, gaussian splatting, 3d gaussian, high-fidelity, compact, motion, ar  
 - **[EGSplat: Multiview Evidence-Guided Optimization for Sparse-View 3D Gaussian Splatting](https://arxiv.org/abs/2612.05541v1)**  
   Authors: Tanveer Younis, Zhanglin Cheng  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.05541v1.pdf)  
-  Keywords: ar, sparse-view, gaussian splatting, 3d gaussian, nerf, geometry, efficient  
+  Keywords: geometry, gaussian splatting, 3d gaussian, efficient, nerf, ar, sparse-view  
 - **[MDGS: Leveraging Temporal Consistency through Motion Dictionary Learning for Dynamic Gaussian Splatting](https://arxiv.org/abs/2612.05465v1)**  
   Authors: The Hiep Nguyen, Thanh Trieu Le Vo, Minh Phuc Nguyen, Duc Dung Nguyen  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.05465v1.pdf)  
-  Keywords: ar, lightweight, autonomous driving, gaussian splatting, dynamic, geometry, sparse view, motion  
+  Keywords: geometry, gaussian splatting, sparse view, ar, motion, dynamic, autonomous driving, lightweight  
 - **[Geometry-Aware Neural Rendering for High-Resolution Novel View Synthesis](https://arxiv.org/abs/2612.04927v1)**  
   Authors: Jialiang Wang, Runmin Zhang, Wuhao Tan, Zhu Yu, Qi Zhang, Ying Feng, Si-Yuan Cao, Huaqi Zhang, Hui-Liang Shen  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.04927v1.pdf)  
-  Keywords: ar, lightweight, gaussian splatting, compact, 3d gaussian, geometry, neural rendering  
+  Keywords: geometry, gaussian splatting, 3d gaussian, compact, ar, neural rendering, lightweight  
 - **[GAMMA: A Feed-Forward 4D Gaussian Reconstruction Model for Novel View Synthesis of Monocular Videos](https://arxiv.org/abs/2612.04905v1)**  
   Authors: Weiqi Zhang, Junsheng Zhou, Xuancheng Zhang, Juntong Fang, Zequn Chen, Donglin Di, Yu-Shen Liu  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.04905v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://weiqi-zhang.github.io/GAMMA)  
-  Keywords: 4d, ar, real-time rendering, gaussian splatting, dynamic, geometry, motion  
+  Keywords: geometry, gaussian splatting, ar, motion, 4d, real-time rendering, dynamic  
 - **[U-MVP: Encode Locally, Decode Globally for Feed-Forward 3D Gaussian Splatting](https://arxiv.org/abs/2612.04098v1)**  
   Authors: Seungkwon Yang, Gyeongjin Kang, Hwasik Jeong, Byeongjin Kang, Hyeongbhin Cho, Eunbyung Park  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.04098v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://yang-gwon2.github.io/UMVP)  
-  Keywords: ar, gaussian splatting, 3d reconstruction, 3d gaussian, geometry  
+  Keywords: 3d reconstruction, geometry, gaussian splatting, 3d gaussian, ar  
 - **[D-FCGS++: Enhanced Feedforward Compression of Dynamic Gaussian Splatting for Streamable Free-Viewpoint Videos](https://arxiv.org/abs/2612.04449v1)**  
   Authors: Zhengxue Cheng, Tingxi Chen, Wenkang Zhang, Li Song, Wenjun Zhang  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.04449v1.pdf)  
-  Keywords: 4d, ar, compression, gaussian splatting, dynamic, 3d gaussian, efficient, geometry, motion, high-fidelity  
-- **[Splagent: 3DGS-Guided Agentic Discovery and Reconstruction of Compositional Indoor Scenes](https://arxiv.org/abs/2612.03734v1)**  
-  Authors: Xuqian Ren, Hao Li, Yalun Dai, Fangzhou Hong, Zhaoxi Chen, Kim-Hui Yap, Juho Kannala, Minye Wu, Ziwei Liu  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.03734v1.pdf)  
-  Keywords: 3d gaussian, gaussian splatting, geometry, ar  
-- **[Complete3D: Unified 3D Scene Reconstruction and Completion](https://arxiv.org/abs/2612.03578v1)**  
-  Authors: Zirui Wang, Weikai Huang, Jieyu Zhang, Xiang Li, James M. Rehg, Zhongzheng Ren  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.03578v1.pdf)  
-  Keywords: geometry, face, ar  
-- **[EPGS-World: Contactable Physical Gaussian Worlds for Real-Time Simulation of Robot Interaction with Elastoplastic Environments](https://arxiv.org/abs/2612.03496v1)**  
-  Authors: Zhenyu Liang, Taicong Chen, Luyu Ju, Jack C. P. Cheng, Chi-Keung Tang  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.03496v1.pdf)  
-  Keywords: geometry, gaussian splatting, ar  
-- **[GeoDYN: 4D Geometry-Grounded Video Diffusion for Dynamic View Synthesis](https://arxiv.org/abs/2612.03356v1)**  
-  Authors: Minjun Kang, Inkyu Shin, Myungchul Kim, Seungho Han, In So Kweon, Kuk-Jin Yoon  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.03356v1.pdf)  
-  Keywords: 4d, geometry, ar, dynamic  
+  Keywords: geometry, gaussian splatting, 3d gaussian, efficient, high-fidelity, compression, ar, motion, 4d, dynamic  
 
 ### Large Scene
 
+- **[A natural language interface for urban 3DGS scene representations using large language models](https://arxiv.org/abs/2612.07126v1)**  
+  Authors: Benjamin Kahl, Marcus Hebel, Michael Arens  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.07126v1.pdf)  
+  Keywords: gaussian splatting, dynamic, 3d gaussian, face, urban scene, segmentation, ar, lighting, semantic  
 - **[EcoLGS: Economical Language Gaussian Splatting for 3D Semantic Understanding](https://arxiv.org/abs/2612.03828v1)**  
   Authors: Mengjiao Ma, Deheng Zhang, Xiaoye Wang, Runyi Yang, Lei Sun, Luc Van Gool, Danda Pani Paudel  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.03828v1.pdf)  
-  Keywords: semantic, ar, compression, gaussian splatting, large scene, understanding, efficient  
+  Keywords: gaussian splatting, efficient, large scene, compression, ar, understanding, semantic  
 - **[SplatSlopes: A Real2Sim2Real RGB-D Test-Time Training Framework for Humanoid Locomotion on Challenging Terrain](https://arxiv.org/abs/2612.03074v1)**  
   Authors: Aneesh Chavan, Claudia Castagna, Rohan Chandra  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.03074v1.pdf)  
-  Keywords: ar, gaussian splatting, 3d gaussian, geometry, human, motion, outdoor  
+  Keywords: geometry, gaussian splatting, 3d gaussian, outdoor, human, ar, motion  
 - **[4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution](https://arxiv.org/abs/2612.01299v1)**  
   Authors: Weiyi Xue, Jialiang Chen, Jiahao Lu, Yuanhao Su, Siqi Li, Yulou Liu, Yiheng Zhang, Wenhao Hong, Yi Wei, Siwei Liu, Sirui Han, Haiping Wang, Yuan Liu  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.01299v1.pdf)  
-  Keywords: ar, gaussian splatting, 3d gaussian, fast, outdoor  
+  Keywords: gaussian splatting, 3d gaussian, outdoor, fast, ar  
 - **[Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering](https://arxiv.org/abs/2611.41729v3)**  
   Authors: Hongjin Chen, Liangwei Qin, Weicheng Feng, Shaojie Ren, Jingwen Sun, Zezhi Liu, Liang Xu, Tonghua Su, Chen Gao, Yong Li, Zhibo Chen  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.41729v3.pdf)  
-  Keywords: semantic, ar, gaussian splatting, 3d gaussian, geometry, motion, outdoor  
+  Keywords: geometry, gaussian splatting, 3d gaussian, outdoor, ar, motion, semantic  
 - **[PanoTrek: Generating Explorable 3D Worlds via Camera-Controlled Panoramic Video](https://arxiv.org/abs/2611.39370v1)**  
   Authors: Jiafu He, Chunyu Song, Dingxi Yang, Wenqi Guo, Zhijin Qin, Zhongqing Han  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.39370v1.pdf)  
-  Keywords: ar, high-fidelity, 3d reconstruction, 3d gaussian, outdoor  
+  Keywords: 3d reconstruction, 3d gaussian, outdoor, high-fidelity, ar  
 - **[Geometrically Accurate Feed-Forward Gaussian Splatting for Unbounded Scenes](https://arxiv.org/abs/2611.35287v1)**  
   Authors: César Díaz Blanco, Zehao Yu, Haofei Xu, Andreas Geiger  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.35287v1.pdf) | [![GitHub](https://img.shields.io/github/stars/blancocd/GAFFGSUS?style=social)](https://github.com/blancocd/GAFFGSUS)  
-  Keywords: ar, face, sparse-view, gaussian splatting, geometry, efficient, outdoor  
+  Keywords: geometry, gaussian splatting, efficient, outdoor, face, ar, sparse-view  
 - **[Lost on Campus: Evaluating Embodied Spatial Reasoning of Vision-Language Models in the Wild](https://arxiv.org/abs/2611.33145v1)**  
   Authors: Zehan Zheng, Yanyuan Chen, Deming Li, Yutao Tang, Jianwen Xie, Alan Yuille, Jieneng Chen, Cheng Peng  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.33145v1.pdf)  
-  Keywords: semantic, ar, gaussian splatting, 3d gaussian, localization, outdoor  
+  Keywords: semantic, gaussian splatting, 3d gaussian, outdoor, ar, localization  
 - **[Seeing to Drive on a Single Board: Attention-Free Depth for Onboard Robot Navigation](https://arxiv.org/abs/2611.32718v1)**  
   Authors: Itai Mizlish, Boaz Ben-Moshe  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.32718v1.pdf) | [![GitHub](https://img.shields.io/github/stars/itaim18/DANIEL?style=social)](https://github.com/itaim18/DANIEL)  
-  Keywords: mapping, ar, slam, fast, outdoor  
+  Keywords: outdoor, fast, slam, mapping, ar  
 - **[Completion-Aware Compression for Progressive 3D Gaussian Splatting](https://arxiv.org/abs/2611.32628v1)**  
   Authors: Reagan Koo, Yeong-Gyu Kim, Eun-Seok Ryu  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.32628v1.pdf)  
-  Keywords: ar, compression, gaussian splatting, compact, large scene, 3d reconstruction, 3d gaussian  
-- **[Mitigating SM-Level Load Imbalance in 3D Gaussian Splatting on GPUs](https://arxiv.org/abs/2611.12319v1)**  
-  Authors: Junha Ryu, Hoi-Jun Yoo  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.12319v1.pdf)  
-  Keywords: ar, lightweight, real-time rendering, autonomous driving, gaussian splatting, 3d gaussian, urban scene  
+  Keywords: 3d reconstruction, gaussian splatting, 3d gaussian, large scene, compression, compact, ar  
 
 ### Model Compression
 
 *Showing the latest 50 out of 181 papers*
 
+- **[Frugal-GS: Democratizing Large-Scale 3DGS Training via Locality-Diversity Aware Image Reordering and Attribute-wise Sparse Adam](https://arxiv.org/abs/2612.06914v1)**  
+  Authors: Dawoon Jeong, Donghyun Lee, Soonho Kim, Jaesik Park, Jae W. Lee, Hongil Yoon  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.06914v1.pdf)  
+  Keywords: gaussian splatting, 3d gaussian, efficient, ar, head  
+- **[StructArt: Dense-to-Structural Representation and Learning for Physical Articulation Inference](https://arxiv.org/abs/2612.06891v1)**  
+  Authors: Haiyan Sun, Dan Wang, Xinrui Cui  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.06891v1.pdf)  
+  Keywords: geometry, gaussian splatting, 3d gaussian, high-fidelity, compact, motion, ar  
+- **[GraLagGS: Physics-Aware Graph Lagrangian Dynamics for Predictive 3D Gaussian Splatting](https://arxiv.org/abs/2612.06543v1)**  
+  Authors: Shogo Sato, Shoichiro Takeda, Takuhiro Kaneko, Tomoyasu Shimada, Riku Inoue, Kazuhiko Murasaki, Takashi Sano, Ryuichi Tanida  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.06543v1.pdf)  
+  Keywords: gaussian splatting, 3d gaussian, ar, dynamic, lightweight  
 - **[ML-2DGS: Real-Time 2D Gaussian Image Fitting for Individual Targets via Learned Gradient Dynamics](https://arxiv.org/abs/2612.05695v1)**  
   Authors: Simon Tibensky, Marek Vanco, Gregor Rozinaj, Radoslav Vargic  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.05695v1.pdf)  
-  Keywords: ar, real-time rendering, gaussian splatting, dynamic, compact, efficient  
+  Keywords: gaussian splatting, efficient, compact, ar, real-time rendering, dynamic  
 - **[EGSplat: Multiview Evidence-Guided Optimization for Sparse-View 3D Gaussian Splatting](https://arxiv.org/abs/2612.05541v1)**  
   Authors: Tanveer Younis, Zhanglin Cheng  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.05541v1.pdf)  
-  Keywords: ar, sparse-view, gaussian splatting, 3d gaussian, nerf, geometry, efficient  
+  Keywords: geometry, gaussian splatting, 3d gaussian, efficient, nerf, ar, sparse-view  
 - **[MDGS: Leveraging Temporal Consistency through Motion Dictionary Learning for Dynamic Gaussian Splatting](https://arxiv.org/abs/2612.05465v1)**  
   Authors: The Hiep Nguyen, Thanh Trieu Le Vo, Minh Phuc Nguyen, Duc Dung Nguyen  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.05465v1.pdf)  
-  Keywords: ar, lightweight, autonomous driving, gaussian splatting, dynamic, geometry, sparse view, motion  
+  Keywords: geometry, gaussian splatting, sparse view, ar, motion, dynamic, autonomous driving, lightweight  
 - **[Geometry-Aware Neural Rendering for High-Resolution Novel View Synthesis](https://arxiv.org/abs/2612.04927v1)**  
   Authors: Jialiang Wang, Runmin Zhang, Wuhao Tan, Zhu Yu, Qi Zhang, Ying Feng, Si-Yuan Cao, Huaqi Zhang, Hui-Liang Shen  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.04927v1.pdf)  
-  Keywords: ar, lightweight, gaussian splatting, compact, 3d gaussian, geometry, neural rendering  
+  Keywords: geometry, gaussian splatting, 3d gaussian, compact, ar, neural rendering, lightweight  
 - **[UA-WMP: Uncertainty-Aware World Models toward Robust Perceptive Legged Locomotion over Challenging Terrains](https://arxiv.org/abs/2612.04822v1)**  
   Authors: Jimin Song, Yongsik Jin, Sang Jun Lee  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.04822v1.pdf)  
-  Keywords: ar, gaussian splatting, compact, 3d gaussian, tracking, motion  
+  Keywords: gaussian splatting, 3d gaussian, tracking, compact, motion, ar  
 - **[D-FCGS++: Enhanced Feedforward Compression of Dynamic Gaussian Splatting for Streamable Free-Viewpoint Videos](https://arxiv.org/abs/2612.04449v1)**  
   Authors: Zhengxue Cheng, Tingxi Chen, Wenkang Zhang, Li Song, Wenjun Zhang  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.04449v1.pdf)  
-  Keywords: 4d, ar, compression, gaussian splatting, dynamic, 3d gaussian, efficient, geometry, motion, high-fidelity  
+  Keywords: geometry, gaussian splatting, 3d gaussian, efficient, high-fidelity, compression, ar, motion, 4d, dynamic  
 - **[EcoLGS: Economical Language Gaussian Splatting for 3D Semantic Understanding](https://arxiv.org/abs/2612.03828v1)**  
   Authors: Mengjiao Ma, Deheng Zhang, Xiaoye Wang, Runyi Yang, Lei Sun, Luc Van Gool, Danda Pani Paudel  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.03828v1.pdf)  
-  Keywords: semantic, ar, compression, gaussian splatting, large scene, understanding, efficient  
-- **[STLoD-GS: Spatio-Temporal Level-of-Detail 4D Gaussian Splatting via On-Demand Test-Time Densification](https://arxiv.org/abs/2612.03230v1)**  
-  Authors: Sangwoon Kwak, Weeyoung Kwon, Jun Young Jeong, Won-Sik Cheong, Hyon-Gon Choo, Jihyong Oh  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.03230v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://cmlab-korea.github.io/STLoD-GS)  
-  Keywords: 4d, ar, lightweight, gaussian splatting, compact, dynamic  
-- **[VFOM-GS: Volumetric Fourier Opacity Maps for Relightable Gaussian Smoke Reconstruction](https://arxiv.org/abs/2612.03104v1)**  
-  Authors: Youchen Xie, Yuefan Shen, Kui Wu, Chen Li, Chenhui Li, Changbo Wang, Jiancong Huang  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.03104v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://xieyouchen.github.io/vfom-gs)  
-  Keywords: 4d, lighting, ar, real-time rendering, sparse-view, dynamic, compact, relightable, shadow, geometry, relighting, efficient  
-- **[AGPO: Anchor-guided progressive optimization for enhancing 3D Gaussian representations](https://arxiv.org/abs/2612.02955v1)**  
-  Authors: Jiaheng Xu, Rui Zhang, Xuran Zhao, Tao Yang, Yunuo Zou, Yan Tian, Xun Wang  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.02955v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://cola012.github.io/AGPO)  
-  Keywords: ar, lightweight, 3d gaussian, geometry, efficient  
+  Keywords: gaussian splatting, efficient, large scene, compression, ar, understanding, semantic  
 
 ### Quality Enhancement
 
+- **[StructArt: Dense-to-Structural Representation and Learning for Physical Articulation Inference](https://arxiv.org/abs/2612.06891v1)**  
+  Authors: Haiyan Sun, Dan Wang, Xinrui Cui  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.06891v1.pdf)  
+  Keywords: geometry, gaussian splatting, 3d gaussian, high-fidelity, compact, motion, ar  
 - **[D-FCGS++: Enhanced Feedforward Compression of Dynamic Gaussian Splatting for Streamable Free-Viewpoint Videos](https://arxiv.org/abs/2612.04449v1)**  
   Authors: Zhengxue Cheng, Tingxi Chen, Wenkang Zhang, Li Song, Wenjun Zhang  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.04449v1.pdf)  
-  Keywords: 4d, ar, compression, gaussian splatting, dynamic, 3d gaussian, efficient, geometry, motion, high-fidelity  
+  Keywords: geometry, gaussian splatting, 3d gaussian, efficient, high-fidelity, compression, ar, motion, 4d, dynamic  
 - **[TracksTo4DGS: Feed-Forward 4D Gaussian Splatting from Dense Tracks](https://arxiv.org/abs/2612.00210v1)**  
   Authors: Leo Segre, Yoad Tewel, Gal Chechik, Yuval Atzmon, Yoni Kasten  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.00210v1.pdf)  
-  Keywords: 4d, ar, gaussian splatting, dynamic, compact, vr, tracking, geometry, motion, high-fidelity  
+  Keywords: geometry, gaussian splatting, high-fidelity, tracking, compact, motion, 4d, ar, vr, dynamic  
 - **[TwinScape-GS: Virtual Flyovers for City-Scale Surface Reconstruction](https://arxiv.org/abs/2611.39665v1)**  
   Authors: Tengkai Wang, Daochang Liu, Saeed Anwar, Ajmal Saeed Mian  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.39665v1.pdf)  
-  Keywords: ar, face, gaussian splatting, geometry, high-fidelity  
+  Keywords: geometry, gaussian splatting, face, high-fidelity, ar  
 - **[PanoTrek: Generating Explorable 3D Worlds via Camera-Controlled Panoramic Video](https://arxiv.org/abs/2611.39370v1)**  
   Authors: Jiafu He, Chunyu Song, Dingxi Yang, Wenqi Guo, Zhijin Qin, Zhongqing Han  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.39370v1.pdf)  
-  Keywords: ar, high-fidelity, 3d reconstruction, 3d gaussian, outdoor  
+  Keywords: 3d reconstruction, 3d gaussian, outdoor, high-fidelity, ar  
 - **[Reconstructing High-Fidelity 3D Part Assemblies via Gaussian Splatting](https://arxiv.org/abs/2611.39035v1)**  
   Authors: Wenhao Li, Zixuan Chen, Jianhuang Lai, Xiaohua Xie  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.39035v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://narcissusex.github.io/AssemblyGS)  
-  Keywords: ar, gaussian splatting, 3d reconstruction, 3d gaussian, tracking, motion, high-fidelity  
+  Keywords: 3d reconstruction, gaussian splatting, 3d gaussian, high-fidelity, tracking, ar, motion  
 - **[Zero-shot Instance-decomposed 3D Gaussian Splatting using a Parametric Body Model for Pedestrians](https://arxiv.org/abs/2611.38675v1)**  
   Authors: Mahan Rafidashti, Maryam Fatemi, Lars Hammarstrand  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.38675v1.pdf)  
-  Keywords: ar, lightweight, autonomous driving, gaussian splatting, dynamic, body, 3d gaussian, high-fidelity  
+  Keywords: gaussian splatting, 3d gaussian, high-fidelity, ar, dynamic, autonomous driving, lightweight, body  
 - **[BoschDreams-7V: Controllable Surround-View Video World Model for Long-Horizon Autonomous Driving](https://arxiv.org/abs/2611.36334v1)**  
   Authors: Chaokang Jiang, Yucai Bai, Peng Zhou, Frank Zhang  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.36334v1.pdf)  
-  Keywords: ar, autonomous driving, gaussian splatting, dynamic, 3d gaussian, high-fidelity  
+  Keywords: gaussian splatting, 3d gaussian, high-fidelity, ar, dynamic, autonomous driving  
 - **[Edit2MeshGS: Bridging 3D Scene Editing and Mesh Reconstruction with 2D Gaussian Splatting](https://arxiv.org/abs/2611.36186v1)**  
   Authors: Bingzhi Fan, Wei Jing, Yaoteng Zhang, Zhitong Xiong, Qi Wang  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.36186v1.pdf)  
-  Keywords: semantic, ar, gaussian splatting, geometry, high-fidelity  
+  Keywords: geometry, gaussian splatting, high-fidelity, ar, semantic  
 - **[MeRM: Large Mesh Reconstruction Model via Neural Geometry Tokens](https://arxiv.org/abs/2611.35307v1)**  
   Authors: Kai Ye, Haoru Wang, Zhongyu Shi, Ding Liang, Yan-Pei Cao, Wenzheng Chen, Baoquan Chen  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.35307v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://illusive-chase.github.io/MeRM-Homepage)  
-  Keywords: ar, face, 3d gaussian, geometry, high-fidelity  
-- **[Revisiting Monocular In-Hand Object Scanning: Dataset, Pose Estimation, and Surface Reconstruction](https://arxiv.org/abs/2611.33824v1)**  
-  Authors: Di Wu, Jeeeun Kim, Shu Kong  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.33824v1.pdf)  
-  Keywords: ar, face, gaussian splatting, dynamic, motion, high-fidelity  
+  Keywords: geometry, 3d gaussian, face, high-fidelity, ar  
 
 ### Ray Tracing
 
 - **[Fast 3D Gaussian Ray Tracing for Wide-Angle Reconstruction](https://arxiv.org/abs/2611.40342v1)**  
   Authors: Miguel Lemus, Yohan Poirier-Ginter, Jean-François Lalonde  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.40342v1.pdf)  
-  Keywords: ar, gaussian splatting, 3d gaussian, ray tracing, fast  
+  Keywords: gaussian splatting, 3d gaussian, fast, ar, ray tracing  
 - **[Neural Render Proxies for Interactive and Differentiable Lighting](https://arxiv.org/abs/2611.17185v1)**  
   Authors: Sergio Sancho, Alexander Rath, Marco Manzi, Pascal Chang, Amit H. Bermano, Derek Nowrouzezahrai, Markus Gross, Marios Papas  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.17185v1.pdf)  
-  Keywords: global illumination, ar, lighting, lightweight, animation, light transport, illumination, path tracing, relighting, fast, efficient  
+  Keywords: illumination, efficient, fast, lightweight, ar, lighting, relighting, animation, path tracing, global illumination, light transport  
 - **[FastGRT: Accelerating Training of 3D Gaussian Ray Tracing](https://arxiv.org/abs/2611.11586v1)**  
   Authors: Meet Banthia, Xiaoteng Liu, Hexu Zhao, Aurojit Panda, Jinyang Li  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.11586v1.pdf)  
-  Keywords: ar, gaussian splatting, 3d gaussian, ray tracing, fast  
+  Keywords: gaussian splatting, 3d gaussian, fast, ar, ray tracing  
 - **[GraftRay: Physically Based Mesh Insertion into Gaussian Splatting Scenes via Path Tracing](https://arxiv.org/abs/2610.37036v3)**  
   Authors: Jinxin Ai, Matthias Nießner  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2610.37036v3.pdf)  
-  Keywords: ar, lighting, gaussian splatting, 3d gaussian, shadow, reflection, path tracing  
+  Keywords: gaussian splatting, 3d gaussian, shadow, ar, lighting, path tracing, reflection  
 - **[Spatial MIMO Channel Rendering: A 3D Gaussian Splatting Approach](https://arxiv.org/abs/2610.36880v1)**  
   Authors: Juntaek Han, Geonha Kim, Chaozheng Wen, Ahmed Alkhateeb, Jun Zhang, Jeonghun Park  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2610.36880v1.pdf)  
-  Keywords: ar, head, gaussian splatting, 3d gaussian, ray tracing, fast  
+  Keywords: gaussian splatting, 3d gaussian, fast, ar, head, ray tracing  
 - **[A Hybrid and Hierarchical Ray Tracing Method for Efficient 3D Gaussian Rendering](https://arxiv.org/abs/2610.13498v1)**  
   Authors: Tiancheng Zhao, Sixu Li, Yuzhou Chen, Hengyu Ding, Zhiming Pan, Chaojian Li  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2610.13498v1.pdf)  
-  Keywords: ar, lighting, head, gaussian splatting, 3d gaussian, ray tracing, efficient  
+  Keywords: gaussian splatting, 3d gaussian, efficient, ar, lighting, head, ray tracing  
 
 ### Relighting
 
-*Showing the latest 50 out of 51 papers*
+*Showing the latest 50 out of 53 papers*
 
+- **[A natural language interface for urban 3DGS scene representations using large language models](https://arxiv.org/abs/2612.07126v1)**  
+  Authors: Benjamin Kahl, Marcus Hebel, Michael Arens  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.07126v1.pdf)  
+  Keywords: gaussian splatting, dynamic, 3d gaussian, face, urban scene, segmentation, ar, lighting, semantic  
+- **[EventGS-SLAM: Event-Guided RGB-D Gaussian Splatting SLAM under Motion Blur and Low Illumination](https://arxiv.org/abs/2612.06921v1)**  
+  Authors: Tianchen Deng, Zihao Tang, Xinbu Zhou, Wentao Zhao, Siting Zhu, Wenhua Wu, Hesheng Wang, Jingchuan Wang  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.06921v1.pdf)  
+  Keywords: illumination, geometry, gaussian splatting, slam, mapping, tracking, ar, motion  
 - **[VFOM-GS: Volumetric Fourier Opacity Maps for Relightable Gaussian Smoke Reconstruction](https://arxiv.org/abs/2612.03104v1)**  
   Authors: Youchen Xie, Yuefan Shen, Kui Wu, Chen Li, Chenhui Li, Changbo Wang, Jiancong Huang  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.03104v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://xieyouchen.github.io/vfom-gs)  
-  Keywords: 4d, lighting, ar, real-time rendering, sparse-view, dynamic, compact, relightable, shadow, geometry, relighting, efficient  
+  Keywords: geometry, shadow, dynamic, efficient, relightable, compact, lighting, 4d, ar, real-time rendering, relighting, sparse-view  
 - **[Reason2Relight: Relighting Gaussian Scenes with VLM Priors](https://arxiv.org/abs/2612.02417v1)**  
   Authors: Jonathan Schmidt, Simon Giebenhain, Matthias Niessner  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.02417v1.pdf)  
-  Keywords: semantic, ar, lighting, face, relightable, illumination, 3d gaussian, geometry, relighting  
+  Keywords: illumination, geometry, 3d gaussian, face, relightable, ar, lighting, relighting, semantic  
 - **[CoAgent3D: Relation-Guided Cooperative Repair for Agentic 3D Scene Reconstruction](https://arxiv.org/abs/2611.41251v1)**  
   Authors: Ziyang Huang, Kaiming Xu, Yizhao Han, Xuan yang, Xiaoxiao Long  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.41251v1.pdf)  
-  Keywords: geometry, lighting, ar  
+  Keywords: lighting, geometry, ar  
 - **[MotionPatch: Motion-Aware Adversarial Patch Optimization in 4D Driving Scenes](https://arxiv.org/abs/2611.40836v1)**  
   Authors: Jinlei Wang, Jiahuan Long, Jiacheng Hou, Yuanhao Huang, Mingkai Sun, Ming Wang, Yang Yang, Wei Peng, Xu Liu, Chengyin Hu, Tingsong Jiang, Hongbo Chen, Wen Yao  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.40836v1.pdf)  
-  Keywords: 4d, lighting, ar, autonomous driving, gaussian splatting, dynamic, illumination, 3d gaussian, geometry, motion  
+  Keywords: illumination, geometry, gaussian splatting, 3d gaussian, dynamic, ar, motion, 4d, lighting, autonomous driving  
 - **[PCGS: Photometrically constrained Gaussian splatting for sparse-view asteroid shape reconstruction](https://arxiv.org/abs/2611.39885v1)**  
   Authors: Xin-Yu Xiao, Fei He, Wei Lin  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.39885v1.pdf)  
-  Keywords: ar, face, sparse-view, gaussian splatting, illumination, shadow, shape reconstruction  
+  Keywords: illumination, gaussian splatting, shadow, shape reconstruction, face, ar, sparse-view  
 - **[JADE: Translucency Needs a Medium -- Editable Subsurface Scattering on Radiant Foam](https://arxiv.org/abs/2611.39801v1)**  
   Authors: Guillermo Figueroa-Araneda, Hector Andrade-Loarca, Shrisudhan Govindarajan, Manny Ko, Andrea Tagliasacchi, Daniel Cremers  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.39801v1.pdf)  
-  Keywords: ar, face, light transport, gaussian splatting, relightable  
+  Keywords: gaussian splatting, face, relightable, ar, light transport  
 - **[DriveWild3R: Feedforward Transient Removal and Compact Reconstruction of Multi-Traversal Driving Data](https://arxiv.org/abs/2611.39071v1)**  
   Authors: Finn Köhler, Chensheng Peng, Jerry Shang, Aaditya Agnihotri, Thomas Monninger, Quentin Herau, Masayoshi Tomizuka, Wei Zhan  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.39071v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://drivewild3r.github.io)  
-  Keywords: ar, lighting, head, gaussian splatting, compact, 3d gaussian, geometry  
+  Keywords: geometry, gaussian splatting, 3d gaussian, compact, ar, head, lighting  
 - **[Beyond Optical Models: Wave-Aware Gaussian Splatting with Two-Bounce Transport for RF Relighting](https://arxiv.org/abs/2611.38587v1)**  
   Authors: Hailiang Lu, Hongyu Mu, Wei Xu, Jie Liu, Yao Yao, Xun Cao, Jianhua Zhang  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.38587v1.pdf)  
-  Keywords: ar, lighting, face, gaussian splatting, relightable, reflection, relighting  
-- **[Neural Rendering Compiler: Generative Video Models as Programmable Renderers](https://arxiv.org/abs/2611.34680v1)**  
-  Authors: Yuxia Zhu, Xinglong Xu, Hao Liang, Linzhuang Sun, Caijun Jia, Qifeng Cai, Jincen Luo, Lei Li, Alden Cai, Asher Qin, Wentao Zhang, Cheng Tan  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.34680v1.pdf)  
-  Keywords: semantic, ar, lighting, face, neural rendering  
-- **[Feed-Forward Adaptive Gaussian Splatting for Interactive Medical Volume Rendering](https://arxiv.org/abs/2611.34478v1)**  
-  Authors: Zhongpai Gao, Benjamin Planche, Meng Zheng, Anwesa Choudhuri, Chaoyi Zhou, Terrence Chen, Ziyan Wu  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.34478v1.pdf) | [![Project](https://img.shields.io/badge/-Project-blue)](https://gaozhongpai.github.io/renderfmnext)  
-  Keywords: ar, lighting, head, face, medical, gaussian splatting, fast  
+  Keywords: gaussian splatting, face, relightable, ar, lighting, relighting, reflection  
 
 ### SLAM
 
-*Showing the latest 50 out of 66 papers*
+*Showing the latest 50 out of 67 papers*
 
+- **[EventGS-SLAM: Event-Guided RGB-D Gaussian Splatting SLAM under Motion Blur and Low Illumination](https://arxiv.org/abs/2612.06921v1)**  
+  Authors: Tianchen Deng, Zihao Tang, Xinbu Zhou, Wentao Zhao, Siting Zhu, Wenhua Wu, Hesheng Wang, Jingchuan Wang  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.06921v1.pdf)  
+  Keywords: illumination, geometry, gaussian splatting, slam, mapping, tracking, ar, motion  
 - **[Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes](https://arxiv.org/abs/2612.06255v1)**  
   Authors: Gaia Borghi, João Carlos Virgolino Soares, Claudio Semini  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.06255v1.pdf)  
-  Keywords: ar, face, gaussian splatting, slam, 3d gaussian, tracking, motion  
+  Keywords: gaussian splatting, 3d gaussian, face, slam, tracking, ar, motion  
 - **[KeyLoc: Keypoints, Not Gaussians, as Landmarks for Visual Relocalization](https://arxiv.org/abs/2612.05821v1)**  
   Authors: Wenlei Yang, Alessio Mazzucchelli, Elisa Ricci, Gabriele Costante, Yiming Wang, Simone Felicioni  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.05821v1.pdf)  
-  Keywords: localization, 3d gaussian, gaussian splatting, ar  
+  Keywords: ar, gaussian splatting, 3d gaussian, localization  
 - **[UA-WMP: Uncertainty-Aware World Models toward Robust Perceptive Legged Locomotion over Challenging Terrains](https://arxiv.org/abs/2612.04822v1)**  
   Authors: Jimin Song, Yongsik Jin, Sang Jun Lee  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.04822v1.pdf)  
-  Keywords: ar, gaussian splatting, compact, 3d gaussian, tracking, motion  
+  Keywords: gaussian splatting, 3d gaussian, tracking, compact, motion, ar  
 - **[VLA-ED: View-Level Asymmetric Environmental Change Detection via Adaptive Gaussian Splatting and Probabilistic Mask Learning](https://arxiv.org/abs/2612.03148v1)**  
   Authors: Teng Wang, Teng Yan, Zhenchao Qi, Beibei Du, Bingzhuo Zhong  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.03148v1.pdf)  
-  Keywords: localization, 3d gaussian, gaussian splatting, ar  
+  Keywords: ar, gaussian splatting, 3d gaussian, localization  
 - **[PhysMap: Online Gaussian Splatting Mapping of Physical Parameters for Interactive Scenes](https://arxiv.org/abs/2612.01495v1)**  
   Authors: Sibaek Lee, Seongbo Ha, Minchul Kang, Kyeongsu Kang, Hyeonwoo Yu  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.01495v1.pdf) | [![GitHub](https://img.shields.io/github/stars/Lab-of-AI-and-Robotics/PhysMap?style=social)](https://github.com/Lab-of-AI-and-Robotics/PhysMap)  
-  Keywords: mapping, ar, gaussian splatting, robotics, slam, tracking, geometry  
+  Keywords: geometry, gaussian splatting, robotics, slam, mapping, tracking, ar  
 - **[Accurate and robust 3D reconstruction of wind turbine blade leading edges from high-resolution images](https://arxiv.org/abs/2612.01372v1)**  
   Authors: Jonathan Sterckx, Michiel Vlaminck, Koenraad De Bauw, Hiep Luong  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.01372v1.pdf)  
-  Keywords: ar, face, gaussian splatting, 3d reconstruction, tracking, motion  
+  Keywords: 3d reconstruction, gaussian splatting, face, tracking, ar, motion  
 - **[PersistGS: Persistence-Aware Gaussian Mapping in Changing Environments](https://arxiv.org/abs/2612.01364v1)**  
   Authors: Fan Guo, Yuhang Lin, Xingyu Zeng, Xinzhu Ma  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.01364v1.pdf) | [![GitHub](https://img.shields.io/github/stars/guofan98/PersistGS?style=social)](https://github.com/guofan98/PersistGS)  
-  Keywords: mapping, ar, gaussian splatting, dynamic, 3d gaussian, motion  
+  Keywords: gaussian splatting, 3d gaussian, mapping, ar, motion, dynamic  
 - **[PGGR-Splat: Differentiable Polarization Guidance for Feed-Forward Gaussian Geometry Refinement](https://arxiv.org/abs/2612.01184v1)**  
   Authors: Rongjia Yu, Tong Jia, Yizhe Liu, Kunyang Wu  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.01184v1.pdf)  
-  Keywords: mapping, ar, face, gaussian splatting, 3d reconstruction, geometry, efficient  
+  Keywords: 3d reconstruction, geometry, gaussian splatting, efficient, face, mapping, ar  
 - **[USGLoc: Uncertainty-Aware Visual Localization via 3D Evidential Semantic Gaussian Splatting](https://arxiv.org/abs/2612.01170v1)**  
   Authors: Thanh Nguyen Canh, Xiem HoangVan, Nak Young Chong  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.01170v1.pdf)  
-  Keywords: semantic, mapping, ar, gaussian splatting, 3d gaussian, localization  
-- **[TracksTo4DGS: Feed-Forward 4D Gaussian Splatting from Dense Tracks](https://arxiv.org/abs/2612.00210v1)**  
-  Authors: Leo Segre, Yoad Tewel, Gal Chechik, Yuval Atzmon, Yoni Kasten  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.00210v1.pdf)  
-  Keywords: 4d, ar, gaussian splatting, dynamic, compact, vr, tracking, geometry, motion, high-fidelity  
+  Keywords: semantic, gaussian splatting, 3d gaussian, mapping, ar, localization  
 
 ### Scene Understanding
 
-*Showing the latest 50 out of 83 papers*
+*Showing the latest 50 out of 85 papers*
 
+- **[UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes](https://arxiv.org/abs/2612.07585v1)**  
+  Authors: Yuchen Xie, Weijie Wang, Zihui Gao, Qihang Cao, Jinghao Guo, Donny Y. Chen, Jiawang Bian  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.07585v1.pdf)  
+  Keywords: 3d gaussian, face, segmentation, ar, understanding, semantic  
+- **[3D gaussian splatting in construction - fundamentals and applications](https://arxiv.org/abs/2612.07166v1)**  
+  Authors: Niels Bartels, Urs Riedlinger, Georgios Toubekis, Philipp Hagedorn, Patrick Herbers, Fabio Pinto da Silva, Carlos Berta Dohrn, Lorenz Krefft, Ludwig Hoegner, Cornelius Preidel, Philipp Schäfer, Florian Schill, Arnulph Fuhrmann  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.07166v1.pdf)  
+  Keywords: geometry, gaussian splatting, 3d gaussian, face, survey, segmentation, ar  
+- **[A natural language interface for urban 3DGS scene representations using large language models](https://arxiv.org/abs/2612.07126v1)**  
+  Authors: Benjamin Kahl, Marcus Hebel, Michael Arens  
+  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.07126v1.pdf)  
+  Keywords: gaussian splatting, dynamic, 3d gaussian, face, urban scene, segmentation, ar, lighting, semantic  
 - **[StreamOcc: 4D Gaussian Splatting for Stream Occupancy Forecasting](https://arxiv.org/abs/2612.05243v1)**  
   Authors: Ye Wu, Ruiqi Song, Nanxin Zeng, Junjie Cheng, Ximiao Li, Yunfeng Ai  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.05243v1.pdf)  
-  Keywords: semantic, 4d, ar, gaussian splatting, motion  
+  Keywords: gaussian splatting, ar, motion, 4d, semantic  
 - **[EcoLGS: Economical Language Gaussian Splatting for 3D Semantic Understanding](https://arxiv.org/abs/2612.03828v1)**  
   Authors: Mengjiao Ma, Deheng Zhang, Xiaoye Wang, Runyi Yang, Lei Sun, Luc Van Gool, Danda Pani Paudel  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.03828v1.pdf)  
-  Keywords: semantic, ar, compression, gaussian splatting, large scene, understanding, efficient  
+  Keywords: gaussian splatting, efficient, large scene, compression, ar, understanding, semantic  
 - **[Articulating Static Splats: Skill-Evolving Agents for Parameterized 3DGS via Replay-based Policy Improvement](https://arxiv.org/abs/2612.03233v1)**  
   Authors: Ruoyu Wu, Beier Wang, Zhongju Wang, Junyan Wang, Yawen Chen, Anton van den Hengel, Huadong Mo, Zhenhong Sun  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.03233v1.pdf)  
-  Keywords: semantic, ar, gaussian splatting, 3d gaussian, motion  
+  Keywords: gaussian splatting, 3d gaussian, ar, motion, semantic  
 - **[Reason2Relight: Relighting Gaussian Scenes with VLM Priors](https://arxiv.org/abs/2612.02417v1)**  
   Authors: Jonathan Schmidt, Simon Giebenhain, Matthias Niessner  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.02417v1.pdf)  
-  Keywords: semantic, ar, lighting, face, relightable, illumination, 3d gaussian, geometry, relighting  
+  Keywords: illumination, geometry, 3d gaussian, face, relightable, ar, lighting, relighting, semantic  
 - **[KENT: Accessory-Based Identity Masking for Privacy-Preserving 3D Facial Avatars](https://arxiv.org/abs/2612.01474v1)**  
   Authors: Dawid Wolkiewicz, Anastasiya Pechko, Przemysław Spurek, Piotr Syga  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.01474v1.pdf)  
-  Keywords: ar, head, face, avatar, 3d gaussian, recognition  
+  Keywords: recognition, 3d gaussian, face, ar, head, avatar  
 - **[OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding](https://arxiv.org/abs/2612.01380v1)**  
   Authors: Jaeyoon Lee, Hojoon Jung, Woohyeon Kim, Jihyong Oh, Jongwon Choi  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.01380v1.pdf)  
-  Keywords: semantic, ar, gaussian splatting, 3d gaussian, geometry, efficient  
+  Keywords: geometry, gaussian splatting, 3d gaussian, efficient, ar, semantic  
 - **[USGLoc: Uncertainty-Aware Visual Localization via 3D Evidential Semantic Gaussian Splatting](https://arxiv.org/abs/2612.01170v1)**  
   Authors: Thanh Nguyen Canh, Xiem HoangVan, Nak Young Chong  
   Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2612.01170v1.pdf)  
-  Keywords: semantic, mapping, ar, gaussian splatting, 3d gaussian, localization  
-- **[Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering](https://arxiv.org/abs/2611.41729v3)**  
-  Authors: Hongjin Chen, Liangwei Qin, Weicheng Feng, Shaojie Ren, Jingwen Sun, Zezhi Liu, Liang Xu, Tonghua Su, Chen Gao, Yong Li, Zhibo Chen  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.41729v3.pdf)  
-  Keywords: semantic, ar, gaussian splatting, 3d gaussian, geometry, motion, outdoor  
-- **[World-R0: A Unified Representation for World Modeling](https://arxiv.org/abs/2611.37003v1)**  
-  Authors: Yifeng Shi, Mingwei Xing, Xinliang Wang, Jinrang Jia, Zhenjia Li  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.37003v1.pdf)  
-  Keywords: semantic, ar, face, compression, dynamic, 3d gaussian, understanding  
-- **[ARCH3D: Agentic Reconstruction of hierarCHical 3D building models](https://arxiv.org/abs/2611.36220v1)**  
-  Authors: Ruiqi Cui, Thor Vestergaard Christiansen, Morten R. Hannemose, Jan Karlshøj, J. Andreas Bærentzen  
-  Links: [![PDF](https://img.shields.io/badge/PDF-arXiv-b31b1b.svg)](https://arxiv.org/pdf/2611.36220v1.pdf)  
-  Keywords: semantic, ar, face, gaussian splatting, 3d gaussian, nerf, segmentation  
+  Keywords: semantic, gaussian splatting, 3d gaussian, mapping, ar, localization  
 
 
 
